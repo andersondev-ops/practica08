@@ -1,0 +1,90 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body, main, section {
+    height: 100%;
+}
+
+body{
+    background: linear-gradient(135deg, #161538 0%, #262d4f 20%, #4f516d 40%, #888191 60%, #c2bbbc 80%, #f1ffec 100%);
+}
+
+
+article {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.tarjeta {
+    display: flex; 
+    width: 600px;
+    border: 3px solid rgb(173, 173, 173);
+    border-radius: 13px;
+    box-shadow: 0 0 15px gray;
+    margin: 100px auto;
+    overflow: hidden; 
+    background-color: rgba(255, 255, 255, 0.8);
+}
+
+
+.tarjeta-header {
+    width: 40%;
+    text-align: center;
+    padding: 15px;
+}
+
+
+.tarjeta-imagen {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    display: block;
+    margin: 10px auto;
+}
+
+#imagen {
+    border-radius: 50%;
+    width: 190px;
+    height: 190px;
+}
+.tarjeta-titulo {
+    font-size: 1.5rem;
+    color: #0f1452;
+    margin-top: 10px;
+}
+
+.tarjeta-subtitulo {
+    color: black;
+    font-weight: bold;
+}
+
+
+.tarjeta-body {
+    width: 60%;
+    padding: 20px;
+    text-align: center;
+}
+
+
+.tarjeta-body p {
+    margin: 0;
+}
+
+.iconos{
+    margin: 0 auto;
+    width: fit-content;
+}
+
+#facebook, #IG {
+    width: 40px;
+    margin: 0 0px;
+    height: 20px;
+    color: #0f1452;
+    
+}
